@@ -15,7 +15,7 @@ It also returns a natural language `explanation` for its analysis.
 Follow these steps to get the analyzer running on your local machine.
 
 ### 1. Prerequisites
-- Python 3.8+
+- Python 3.11+
 - `pip` and `venv` for package management
 
 ### 2. Installation
